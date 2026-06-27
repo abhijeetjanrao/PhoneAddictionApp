@@ -1,0 +1,5 @@
+Model,Best Params,Accuracy,Precision,Recall,F1 Score,ROC AUC
+Decision Tree,"{'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 5}",0.965,0.9827586206896551,0.9810671256454389,0.9819121447028424,0.7273756680858774
+Logistic Regression,"{'C': 10, 'penalty': 'l1', 'solver': 'liblinear'}",0.9916666666666667,1.0,0.9913941480206541,0.9956784788245462,1.0
+SVM,"{'C': 10, 'gamma': 'scale', 'kernel': 'linear'}",0.99,1.0,0.9896729776247849,0.9948096885813149,0.9991847087598515
+Random Forest,"{'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 1, 'min_samples_split': 5, 'n_estimators': 100}",0.98,0.9879931389365352,0.9913941480206541,0.9896907216494846,0.9771718452758402
