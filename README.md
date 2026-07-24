@@ -1,21 +1,30 @@
-<<<<<<< HEAD
-# 1. Initialize git
-git init
+# Phone Addiction Predictor
 
-# 2. Stage all files
-git add .
+A machine learning project that predicts phone addiction levels in teenagers based on usage patterns and behavioral data.
 
-# 3. First commit
-git commit -m "Initial commit: Phone Addiction Predictor ML app"
+## Overview
+This project trains a model on a teen phone usage dataset to predict addiction risk/severity, and serves predictions through a simple app.
 
-# 4. Rename branch to main (standard)
-git branch -M main
+## Tech Stack
+- Python
+- Pandas / NumPy
+- Scikit-learn (or specify your actual library)
+- Streamlit / Flask (whichever `app.py` uses)
 
-# 5. Connect to your GitHub repo (create an empty repo on github.com first)
-git remote add origin https://github.com/YOUR_USERNAME/PhoneAddictionApp.git
+## Project Structure
+- `full_training_script.py` — trains the ML model on the dataset
+- `app.py` — serves predictions via a web app
+- `models/` — saved trained model artifacts
+- `teen_phone_addiction_dataset.csv` — training dataset
+- `model_results.csv` — model evaluation metrics
 
-# 6. Push
-git push -u origin main
-=======
-# PhoneAddictionApp
->>>>>>> e2729a0c81f45625faa2210f4016e3e2ca6ce217
+## Getting Started
+
+### 1. Install dependencies
+pip install -r requirements.txt
+### 2. Train the model
+python full_training_script.py
+### 3. Run the app
+python app.py
+## Results
+See `model_results.csv` for evaluation metrics.
